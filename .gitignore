@@ -1,0 +1,30 @@
+# Python y Entornos
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Logs y Trazabilidad
+*.log
+pipeline.log
+
+# Datos y Archivos Locales
+*.csv
+*.xlsx
+*.json
+
+# Docker y Base de Datos
+postgres_data/
+pgdata/
+
+# Seguridad / Credenciales
+.env
+secret.env
+
+# Editores de Código y SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
